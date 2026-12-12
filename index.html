@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eliaz Titto Anugrah — UI/UX &amp; Product Designer</title>
+  <meta
+    name="description"
+    content="Portfolio of Eliaz Titto Anugrah, a UI/UX & Product Designer crafting bold digital products, scalable design systems, and tactile micro-interactions."
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23141413'/%3E%3Ccircle cx='22' cy='22' r='10' fill='%23FF4D2E'/%3E%3Crect x='34' y='14' width='16' height='16' rx='4' fill='%23C8F550'/%3E%3Cpath d='M16 42h32v8H16z' fill='%232E4BFF'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden>
+    <span class="toast-dot" aria-hidden="true"></span>
+    <span id="toast-message">Copied to clipboard!</span>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand-logo" aria-label="Home">
+        <span class="brand-badge" id="brand-mark">ET.</span>
+        <span class="brand-name" id="nav-name">Eliaz Titto Anugrah</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#craft-lab">Craft Lab</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="icon-btn"
+          aria-label="Toggle studio dark mode"
+          title="Switch Light / Dark Studio theme"
+        >
+          <span class="theme-icon-sun" aria-hidden="true">☀</span>
+          <span class="theme-icon-moon" aria-hidden="true">☾</span>
+        </button>
+        <button type="button" id="open-resume-btn" class="btn btn-outline btn-sm">
+          Resume
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm">Let’s Talk</a>
+        <button
+          type="button"
+          id="mobile-menu-toggle"
+          class="mobile-toggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <a href="#work" class="mobile-link">Work</a>
+      <a href="#craft-lab" class="mobile-link">Craft Lab</a>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <button type="button" id="mobile-resume-btn" class="btn btn-outline">
+        View Resume
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="availability-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span id="availability-text">Available for Q1/Q2 Projects</span>
+          </div>
+
+          <p class="hero-eyebrow" id="hero-eyebrow">
+            Product Designer · Design Systems · Creative Prototyper
+          </p>
+
+          <h1 class="hero-title" id="hero-headline">
+            Designing <span class="word-pill word-coral">bold</span> digital
+            <span class="word-pill word-cobalt">products</span> people love.
+          </h1>
+
+          <p class="hero-bio" id="hero-bio">
+            I bridge playful visual craft with measurable product outcomes—turning complex workflows into intuitive interfaces, scalable design systems, and tactile micro-interactions.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#work" class="btn btn-primary btn-lg">
+              Explore Selected Work
+              <span aria-hidden="true">↗</span>
+            </a>
+            <button type="button" id="copy-email-hero" class="btn btn-secondary btn-lg">
+              <span class="btn-mono-dot" aria-hidden="true"></span>
+              Copy Email
+            </button>
+          </div>
+
+          <div class="hero-stats" id="hero-stats"></div>
+        </div>
+
+        <!-- Interactive Figma-Inspired Hero Canvas -->
+        <div class="hero-canvas-wrap reveal">
+          <div class="artboard-frame" id="hero-artboard">
+            <div class="artboard-toolbar">
+              <div class="artboard-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="artboard-label">frame / hero_concept_v4.fig</span>
+              <button type="button" id="shuffle-stickers-btn" class="artboard-shuffle">
+                Shuffle Vibe ✦
+              </button>
+            </div>
+
+            <div class="artboard-body">
+              <div class="artboard-grid-bg" aria-hidden="true"></div>
+
+              <!-- Floating Designer Cursors -->
+              <div class="collab-cursor cursor-coral" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M2 2L14 6.5L8.5 8.5L6.5 14L2 2Z" fill="currentColor" stroke="#141413" stroke-width="1.5"/>
+                </svg>
+                <span>Eliaz Titto Anugrah</span>
+              </div>
+
+              <div class="collab-cursor cursor-cobalt" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M2 2L14 6.5L8.5 8.5L6.5 14L2 2Z" fill="currentColor" stroke="#141413" stroke-width="1.5"/>
+                </svg>
+                <span>UX Review</span>
+              </div>
+
+              <!-- Central Interactive UI Specimen -->
+              <div class="specimen-card" id="hero-specimen">
+                <div class="specimen-top">
+                  <span class="specimen-badge">UI SPEC · 2026</span>
+                  <span class="specimen-status" id="specimen-mood">Playful Mode</span>
+                </div>
+                <div class="specimen-visual">
+                  <div class="swatch-row">
+                    <button type="button" class="swatch-btn is-active" data-art-accent="coral" aria-label="Coral accent" style="--sw:#FF4D2E"></button>
+                    <button type="button" class="swatch-btn" data-art-accent="cobalt" aria-label="Cobalt accent" style="--sw:#2E4BFF"></button>
+                    <button type="button" class="swatch-btn" data-art-accent="lime" aria-label="Lime accent" style="--sw:#C8F550"></button>
+                    <button type="button" class="swatch-btn" data-art-accent="orchid" aria-label="Orchid accent" style="--sw:#B86BFF"></button>
+                  </div>
+                  <div class="specimen-chart" aria-hidden="true">
+                    <div class="bar" style="--h:48%"></div>
+                    <div class="bar" style="--h:82%"></div>
+                    <div class="bar" style="--h:64%"></div>
+                    <div class="bar bar-accent" style="--h:96%"></div>
+                    <div class="bar" style="--h:74%"></div>
+                  </div>
+                </div>
+                <div class="specimen-footer">
+                  <div>
+                    <p class="specimen-metric">+42% Delight</p>
+                    <p class="specimen-sub">Click swatches to test live tokens</p>
+                  </div>
+                  <span class="specimen-chip">AAA 7.4:1</span>
+                </div>
+              </div>
+
+              <!-- Tactile Stickers -->
+              <div class="sticker sticker-star" aria-hidden="true">✦ Craft First</div>
+              <div class="sticker sticker-token" aria-hidden="true">radius: 20px</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee Ribbon -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track" id="marquee-track"></div>
+    </div>
+
+    <!-- Selected Work Section -->
+    <section class="section work-section" id="work">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">01 / SELECTED CASE STUDIES</span>
+            <h2 class="section-title">Work that ships &amp; sparks joy.</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category" id="project-filters">
+            <button type="button" class="filter-btn is-active" data-filter="All" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-btn" data-filter="Product Design" role="tab" aria-selected="false">Product Design</button>
+            <button type="button" class="filter-btn" data-filter="Design System" role="tab" aria-selected="false">Design System</button>
+            <button type="button" class="filter-btn" data-filter="Mobile App" role="tab" aria-selected="false">Mobile App</button>
+            <button type="button" class="filter-btn" data-filter="Brand & Web" role="tab" aria-selected="false">Brand &amp; Web</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Craft Lab: Interactive UI Playground -->
+    <section class="section craft-section" id="craft-lab">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">02 / INTERACTIVE CRAFT LAB</span>
+            <h2 class="section-title">Don’t just read about craft—play with it.</h2>
+          </div>
+          <p class="section-lead">
+            Tune live design tokens below to see how color, geometry, and tactile elevation transform a product component in real time.
+          </p>
+        </div>
+
+        <div class="craft-workbench reveal">
+          <!-- Controls Panel -->
+          <div class="craft-controls">
+            <div class="control-group">
+              <span class="control-label">01. Accent Palette</span>
+              <div class="palette-options" id="lab-palette-controls">
+                <button type="button" class="palette-pill is-active" data-palette="coral">
+                  <span class="dot" style="background:#FF4D2E"></span> Coral
+                </button>
+                <button type="button" class="palette-pill" data-palette="cobalt">
+                  <span class="dot" style="background:#2E4BFF"></span> Cobalt
+                </button>
+                <button type="button" class="palette-pill" data-palette="lime">
+                  <span class="dot" style="background:#C8F550"></span> Lime
+                </button>
+                <button type="button" class="palette-pill" data-palette="orchid">
+                  <span class="dot" style="background:#B86BFF"></span> Orchid
+                </button>
+                <button type="button" class="palette-pill" data-palette="marigold">
+                  <span class="dot" style="background:#FFB800"></span> Marigold
+                </button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <span class="control-label">02. Corner Geometry</span>
+              <div class="segmented-control" id="lab-radius-controls">
+                <button type="button" class="seg-btn" data-radius="4px">Sharp (4px)</button>
+                <button type="button" class="seg-btn is-active" data-radius="20px">Balanced (20px)</button>
+                <button type="button" class="seg-btn" data-radius="32px">Soft (32px)</button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <span class="control-label">03. Surface Elevation</span>
+              <div class="segmented-control" id="lab-shadow-controls">
+                <button type="button" class="seg-btn is-active" data-elevation="neo">Tactile Offset</button>
+                <button type="button" class="seg-btn" data-elevation="soft">Soft Ambient</button>
+                <button type="button" class="seg-btn" data-elevation="flat">Flat Wireframe</button>
+              </div>
+            </div>
+
+            <div class="token-readout">
+              <span class="token-title">LIVE CSS TOKENS</span>
+              <code id="lab-token-code">--accent: #FF4D2E; --radius: 20px; --elevation: tactile;</code>
+            </div>
+          </div>
+
+          <!-- Live Interactive Preview Stage -->
+          <div class="craft-stage" id="craft-stage" data-palette="coral" data-elevation="neo" style="--lab-radius: 20px;">
+            <div class="stage-bg-pattern" aria-hidden="true"></div>
+            <div class="preview-widget">
+              <div class="widget-header">
+                <span class="widget-tag">Sprint 14 · Live Prototype</span>
+                <button type="button" id="widget-bookmark-btn" class="widget-bookmark" aria-pressed="false" aria-label="Bookmark prototype">
+                  ★
+                </button>
+              </div>
+              <h3 class="widget-title">Design System v3 Rollout</h3>
+              <p class="widget-desc">
+                Interactive token testing card with keyboard focus rings, accessible contrast, and tactile feedback.
+              </p>
+
+              <div class="widget-progress-wrap">
+                <div class="widget-progress-meta">
+                  <span>Component Readiness</span>
+                  <strong id="widget-progress-pct">84%</strong>
+                </div>
+                <div class="widget-progress-track">
+                  <div class="widget-progress-fill" id="widget-progress-fill" style="width: 84%"></div>
+                </div>
+              </div>
+
+              <div class="widget-actions">
+                <button type="button" id="widget-boost-btn" class="widget-cta">
+                  Ship Milestone +8%
+                </button>
+                <button type="button" id="widget-reset-btn" class="widget-ghost">
+                  Reset
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About, Capabilities & Experience -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">03 / CAPABILITIES &amp; JOURNEY</span>
+            <h2 class="section-title">Systems thinker with an illustrator’s heart.</h2>
+          </div>
+          <p class="section-lead">
+            Over 6 years partnering with founders, PMs, and engineers to take ambitious ideas from messy sticky notes to polished, loved software.
+          </p>
+        </div>
+
+        <div class="capabilities-grid" id="capabilities-grid"></div>
+
+        <div class="experience-layout reveal">
+          <div class="experience-intro">
+            <span class="section-kicker">EXPERIENCE TIMELINE</span>
+            <h3>Where I’ve shaped products.</h3>
+            <p>
+              I thrive in cross-functional teams where design sits beside engineering and product strategy from day one.
+            </p>
+            <button type="button" id="about-resume-btn" class="btn btn-primary">
+              Inspect Full CV ↗
+            </button>
+          </div>
+          <div class="experience-list" id="experience-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">04 / KIND WORDS</span>
+            <h2 class="section-title">Trusted by product &amp; engineering leaders.</h2>
+          </div>
+        </div>
+        <div class="testimonials-grid" id="testimonials-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-info">
+            <span class="section-kicker kicker-light">05 / START A CONVERSATION</span>
+            <h2 class="contact-title">Have a bold product idea? Let’s build it together.</h2>
+            <p class="contact-subtitle">
+              Open for product design leadership, 0→1 MVP sprints, and design system engagements.
+            </p>
+
+            <div class="contact-direct">
+              <button type="button" id="copy-email-contact" class="email-pill">
+                <span id="contact-email-text">hello@eliaztitto.design</span>
+                <span class="copy-tag">Copy</span>
+              </button>
+            </div>
+
+            <div class="social-links" id="social-links"></div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="sender-name">Your Name</label>
+                <input type="text" id="sender-name" name="name" placeholder="e.g. Jordan Lee" required />
+              </div>
+              <div class="field">
+                <label for="sender-email">Email Address</label>
+                <input type="email" id="sender-email" name="email" placeholder="jordan@company.com" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <span class="field-label">What can we collaborate on?</span>
+              <div class="topic-pills" id="topic-pills">
+                <button type="button" class="topic-pill is-active" data-topic="Product Design">Product Design</button>
+                <button type="button" class="topic-pill" data-topic="Design System">Design System</button>
+                <button type="button" class="topic-pill" data-topic="Brand & Web">Brand &amp; Web</button>
+                <button type="button" class="topic-pill" data-topic="Advisory">Advisory</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="sender-message">Project Brief</label>
+              <textarea
+                id="sender-message"
+                name="message"
+                rows="4"
+                placeholder="Tell me about your timeline, goals, and what success looks like..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-lime btn-lg full-width">
+              Send Message ✦
+            </button>
+            <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footer-copy">© 2026 Eliaz Titto Anugrah. Crafted with bold colors, clean code &amp; zero templates.</p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div id="case-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-meta-top">
+          <span class="modal-badge" id="modal-category">Product Design</span>
+          <span class="modal-year" id="modal-year">2026</span>
+        </div>
+        <button type="button" id="close-case-modal" class="modal-close" aria-label="Close case study">✕</button>
+      </div>
+
+      <div class="modal-scroll">
+        <h2 class="modal-title" id="modal-title">Project Title</h2>
+        <p class="modal-summary" id="modal-summary"></p>
+
+        <div class="modal-info-strip" id="modal-info-strip"></div>
+
+        <div class="modal-mockup-stage" id="modal-mockup-stage"></div>
+
+        <div class="modal-metrics" id="modal-metrics"></div>
+
+        <div class="modal-narrative">
+          <div class="narrative-block">
+            <h3>01. The Challenge</h3>
+            <p id="modal-problem"></p>
+          </div>
+          <div class="narrative-block">
+            <h3>02. Research &amp; Process</h3>
+            <p id="modal-process"></p>
+          </div>
+          <div class="narrative-block">
+            <h3>03. The Solution</h3>
+            <p id="modal-solution"></p>
+          </div>
+        </div>
+
+        <div class="modal-deliverables">
+          <h3>Key Deliverables</h3>
+          <ul id="modal-deliverables-list"></ul>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" id="prev-case-btn" class="btn btn-outline btn-sm">← Previous</button>
+        <button type="button" id="next-case-btn" class="btn btn-primary btn-sm">Next Case Study →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Resume Quick-View Modal -->
+  <div id="resume-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+    <div class="modal-dialog modal-dialog-sm">
+      <div class="modal-header">
+        <div>
+          <span class="modal-badge">CURRICULUM VITAE</span>
+        </div>
+        <button type="button" id="close-resume-modal" class="modal-close" aria-label="Close resume">✕</button>
+      </div>
+      <div class="modal-scroll resume-body" id="resume-body"></div>
+      <div class="modal-footer">
+        <button type="button" id="print-resume-btn" class="btn btn-primary btn-sm">Print / Save as PDF ↗</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/portfolio-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
